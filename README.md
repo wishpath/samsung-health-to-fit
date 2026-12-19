@@ -27,4 +27,5 @@ Converts heart rate data from a non-GPS Samsung Health workout (`live_data.json`
          - 9b9788fd-1d70-4f82-8f8f-422e0efc59fd
          - 695c001e-a549-48ac-b374-9739e2006d1c
 4. In the same export folder, go to `jsons\com.samsung.shealth.exercise\<first character of datauuid>\` and find `<datauuid>.com.samsung.health.exercise.live_data.json`.
-5. Put that file in the classpath root (e.g. `src/main/resources/target_json_files`) and run the converter.
+5. Put that file in the `src/main/resources/target_json_files` and run the converter.
+6. Find the results in `src/main/resources/output`
